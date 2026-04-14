@@ -1,0 +1,71 @@
+# =========================
+# Terraform
+# =========================
+.terraform.lock.hcl
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+terraform.tfvars.json
+crash.log
+crash.*.log
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file (keep if you want reproducible builds)
+# Uncomment the next line if you DON'T want to track it
+# .terraform.lock.hcl
+
+# =========================
+# AWS Credentials
+# =========================
+.aws/
+**/aws_credentials*
+**/secrets.tf
+**/secrets.auto.tfvars
+
+# =========================
+# SSH Keys
+# =========================
+*.pem
+*.key
+*.pub
+
+# =========================
+# Lambda / Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# =========================
+# OS / Editor Noise
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Backup / Temp Files
+# =========================
+*.bak
+*.tmp
